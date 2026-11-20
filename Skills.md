@@ -81,7 +81,7 @@ marketplace.
 
 ### Case validity
 
-- **`dingduff-validity-check`** (v3.7) — before an argument rests on a case,
+- **`dingduff-validity-check`** (v3.9) — before an argument rests on a case,
   confirms the case is still good law **for the proposition you're citing it
   for** (a case gutted on one holding can be untouched on another). It traces
   the case's own appellate history, sweeps forward for opinions that overruled,
@@ -92,7 +92,7 @@ marketplace.
   it's unusable, and an explicit statement of what the check could **not** see.
   Use it on the cases an argument actually rests on, on any case an opponent
   hands you, and whenever a cite-check flags an authority.
-  Download: [`dingduff_validity-check_v3.7.skill`](https://github.com/DingDuff/dingduff-public/blob/HEAD/dist/dingduff_validity-check_v3.7.skill)
+  Download: [`dingduff_validity-check_v3.9.skill`](https://github.com/DingDuff/dingduff-public/blob/HEAD/dist/dingduff_validity-check_v3.9.skill)
   **It reads the docket.** For a federal case, the most common way
   a decision stops being law is that it was appealed, reversed, vacated, or
   amended on reconsideration — and a vacatur on reconsideration often leaves no
@@ -110,14 +110,14 @@ marketplace.
 
 ### Citation checking
 
-- **`dingduff-citation-check`** (v2.5.8) — after you draft a memo (Markdown, **Word, or
+- **`dingduff-citation-check`** (v2.5.9) — after you draft a memo (Markdown, **Word, or
   Google Docs**), verifies every citation against the opinion and statute files
   you saved **plus any other source you supply** — a Restatement section, a case
   missing from CourtListener, the other side's brief, a factual PDF — quality-checks
   that each highlighted passage is the on-point part of the source, and opens a
   review panel showing the memo and each source side by side. Runs entirely in
   your own session.
-  Download: [`dingduff_citation-check_v2.5.8.skill`](https://github.com/DingDuff/dingduff-public/blob/HEAD/dist/dingduff_citation-check_v2.5.8.skill)
+  Download: [`dingduff_citation-check_v2.5.9.skill`](https://github.com/DingDuff/dingduff-public/blob/HEAD/dist/dingduff_citation-check_v2.5.9.skill)
   Needs `python3` (Cowork and Claude Code provide it). Save case/statute sources
   first via `fetch_opinion_file` / `fetch_statute_file`; drop any other source (text or a
   text-layer PDF) into your working folder.
